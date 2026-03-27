@@ -5,6 +5,7 @@ Een GitHub Wiki is een ingebouwde feature van GitHub waar je per repository een 
 
 ## Waarom?
 Het is van essentie dat wij documentatie bijhouden voor ons project. Zonder afspraken of implementatiedetails op te schrijven, zijn wij afhankelijk van mondeling of schriftelijk contact. Met documentatie, kunnen wij zonder overbodige communicatie aan de slag.  
+  
 GitHub Wiki biedt een centrale plek waar we onze documentatie kunnen plaatsen en vinden, waar alle teamleden, opdrachtgevers en docenten er makkelijk bij kunnen. 
 Omdat GitHub Wiki via markdown werkt is het heel eenvoudig om nette, consistente pagina's te schrijven.  
 
