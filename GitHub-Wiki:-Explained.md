@@ -15,6 +15,7 @@ Navigeer naar de repository, en in een van de bovenste tabs is Wiki te vinden. D
 ---
 
 ## References:
+
 - https://docs.github.com/en/contributing/writing-for-github-docs/best-practices-for-github-docs
 - https://github.com/MarkUsProject/Wiki
 - https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages
