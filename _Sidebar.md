@@ -6,6 +6,7 @@
 
 # Sprints
 ## [Sprint Planning](https://github.com/edu-nextuse/Documentatie/wiki/Sprint-Planning)  
+## [EPIC/ISSUE TEMPLATE](https://github.com/edu-nextuse/Documentatie/wiki/EPIC-ISSUE-TEMPLATE)
 
 ## Sprint 4
 ### [Presentatie](https://github.com/edu-nextuse/Documentatie/wiki/Sprint-4-presentatie)  
