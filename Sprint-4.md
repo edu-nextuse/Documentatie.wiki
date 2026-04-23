@@ -25,3 +25,6 @@ Meer tekst hier.
 > Als ontwikkelteam willen wij expirimenteren met camera tracking op de Pi5 zodat wij voortgang maken.  
 
 Meer tekst hier.
+
+# Retrospective.
+Vul hier retrospective in, losse notities is prima.
