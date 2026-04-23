@@ -1,5 +1,19 @@
 # GitHub Wiki
 
+## Guidelines
+
+Iedere EPIC of losse issue krijgt een eigen Github Wiki pagina. Deze wordt aangemaakt door de developer die de EPIC of issue assigned krijgt. 
+
+### Criteria
+- Titel = Sprint[n] #[EPIC of issue nummer] (Titel met tekst is optioneel, omdat Userstories titels erg lang zijn in ons project.)
+- Link naar de issue 
+
+Niet zeker? Gebruik de [template.](https://github.com/edu-nextuse/Documentatie/wiki/EPIC-ISSUE-TEMPLATE)
+
+---
+
+# Verdere informatie
+
 ## Wat?
 Een GitHub Wiki is een ingebouwde feature van GitHub waar je per repository een collectie aan markdown-pagina's kan bewerken. Hier kunnen wij onze ideeën, afspraken, kernprincipes, en technische ontwerpdetails in kwijt. 
 
