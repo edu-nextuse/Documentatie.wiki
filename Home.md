@@ -11,3 +11,5 @@ Onedrive wordt gebruikt voor grotere bestanden of documenten die niet goed in Gi
 > [Onedrive link](https://hanzenl-my.sharepoint.com/:f:/g/personal/j_snel_st_hanze_nl/IgC3rCSyJV4TTY1v2C5zfQkKAf3UwXc8UjVthbDzUrOoyLE?e=kOpo2e)
 
 
+
+
