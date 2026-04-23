@@ -1,6 +1,6 @@
 # Intropagina voor de nextuse organisatie Github Wiki!
 
-Hier bevindt zich de documentatie dat gebruikt wordt voor **IOT-I** project door groep 5D.  
+Hier bevindt zich de documentatie dat gebruikt wordt voor **IOT** project door groep 5D.  
 
 ## Over het IoT project
 Hier moet tekst komen over het project waar we aan werken, hier kan het concept in verwerkt worden.
