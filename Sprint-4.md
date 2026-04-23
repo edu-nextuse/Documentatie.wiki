@@ -1,4 +1,4 @@
-### [Sprintboard Sprint 4](https://github.com/orgs/edu-nextuse/projects/3/views/3?sliceBy%5Bvalue%5D=Sprint+4)
+[Sprintboard Sprint 4](https://github.com/orgs/edu-nextuse/projects/3/views/3?sliceBy%5Bvalue%5D=Sprint+4)
 ---
 
 # Sprint 4
