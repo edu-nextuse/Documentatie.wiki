@@ -19,7 +19,9 @@ Meer tekst hier.
 ## EPIC#74 
 > Als opdrachtgever wil ik een roadmap richting de MVP zien zodat ik weet wat ik kan verwachten.  
 
-Meer tekst hier.
+Subissue: _Als ontwikkleteam willen wij in kaart brengen wat wij een MVP vinden zodat we weten waar we naar toe werken._
+Hierbij de link naar het onedrive docx bestand waar een verslag in staat over onze blik op MVP. 
+[Linkje](https://hanzenl-my.sharepoint.com/:w:/r/personal/j_snel_st_hanze_nl/Documents/iot/Project%20Map/Sprint%204/Ons%20idee%20van%20een%20MVP.docx?d=w75fe31fd9c804323904815793082a5a5&csf=1&web=1&e=dJeeUj)
 
 ## EPIC#60 
 > Als ontwikkelteam willen wij expirimenteren met camera tracking op de Pi5 zodat wij voortgang maken.  
