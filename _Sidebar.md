@@ -9,7 +9,7 @@
 
 #### Sprint 1
 #### Sprint 2
-#### Sprint 3
+#### [Sprint 3](https://github.com/edu-nextuse/Documentatie/wiki/Sprint-3)
 #### [Sprint 4](https://github.com/edu-nextuse/Documentatie/wiki/Sprint-4)
 #### Sprint 5
 #### Sprint 6
