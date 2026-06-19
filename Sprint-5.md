@@ -30,4 +30,12 @@ Subissue:
 Meer tekst hier.
 
 # Retrospective.
-Vul hier retrospective in, losse notities is prima.
+
+## Wat ging er goed
+- lekker vakantie gehad! :)
+- Ondanks de vakantie toch veel samen kunnen doen
+- Verder weinig aan te merken, veel vrij geweest
+
+## Wat kon er beter
+- Weinig communicatie, maar veel vrij, dus ja.
+- Verder niet heel eerlijk om nu te gaan wijzen naar dingen. Het was een zeer gebroken sprint.
