@@ -31,3 +31,12 @@ Meer tekst hier.
 # Retrospective.
 
 ## Wat ging er goed
+- Communicatie was erg goed deze keer, houd dit vast!
+- We hadden toch een paar dependencies in de sprint zitten, toch hebben we het goed met elkaar gedaan!
+- Demo ging erg goed. Iedereen had een lekkere flow.
+
+## Wat kan er beter
+- Demo deadline inleverdatum instellen. We willen graag alle demo onderdelen woensdag voor de demo verzamelen
+- Communiceer duidelijk wanneer je niet aanwezig bent tijdens een projectmeeting / projectafspraak
+- demo deadlines aanmaken. We willen stories maken voor de deadlines die we kunnen afstrepen.
+- Stand ups beter plannen. We hebben soms geen plek om het te doen. Eerder inplannen
